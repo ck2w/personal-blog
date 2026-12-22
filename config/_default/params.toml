@@ -50,7 +50,19 @@ SortBy              = "default"
 ## Comments
 [comments]
     enabled  = true
-    provider = "disqus"
+    provider = "giscus"
 
-    # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
-    # Copy the configurations you need from there and paste it here.
+    [comments.giscus]
+        repo             = "ck2w/personal-blog"
+        repoID           = "R_kgDOVXh7DA"
+        category         = "Announcements"
+        categoryID       = "DIC_kwDOVXh7DM4DOEyr"
+        mapping          = "pathname"
+        strict           = 0
+        reactionsEnabled = 1
+        emitMetadata     = 0
+        inputPosition    = "bottom"
+        lightTheme       = "preferred_color_scheme"
+        darkTheme        = "preferred_color_scheme"
+        lang             = "zh-CN"
+        loading          = "eager"
