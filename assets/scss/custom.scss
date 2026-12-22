@@ -1,6 +1,21 @@
-.sidebar header .site-avatar .site-logo {
-    box-sizing: border-box;
-    padding: 7.5%;
-    object-fit: contain;
+.sidebar header .site-avatar > a {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 50%;
     background-color: #fff;
+    box-shadow: var(--shadow-l1);
+}
+
+.sidebar header .site-avatar .site-logo {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.sidebar header .site-description:empty {
+    display: none;
 }
