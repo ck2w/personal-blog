@@ -1,0 +1,9 @@
+{{- $page := . -}}
+{{- with .Site.Params.goatcounter.siteURL -}}
+    {{- $siteURL := strings.TrimSuffix "/" . -}}
+    <script defer src="https://gc.zgo.at/count.js" data-goatcounter="{{ $siteURL }}/count"></script>
+    {{- if and $page.IsPage (eq $page.Section "post") -}}
+        {{- $script := resources.Get "js/article-views.js" | fingerprint -}}
+        <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+    {{- end -}}
+{{- end -}}

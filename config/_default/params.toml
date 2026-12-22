@@ -9,6 +9,9 @@ favicon        = "img/favicon.png"
 # lastmod = sort by last modified date, in descending order
 SortBy              = "default"
 
+[goatcounter]
+    siteURL = "https://chken4869.goatcounter.com"
+
 [footer]
     since      = 2020
     customText = ""
